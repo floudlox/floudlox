@@ -19,6 +19,8 @@
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=css" height="40" alt="csharp logo"  />
   <img width="12" />
+  <img src="https://skillicons.dev/icons?i=win" height="40" alt="csharp logo"  />
+  <img width="12" />
 </div>
 
 ###
