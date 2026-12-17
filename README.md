@@ -10,6 +10,12 @@
 
 </div>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/floudlox/floudlox/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/floudlox/floudlox/output/github-snake.svg">
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/floudlox/floudlox/output/github-snake.svg">
+</picture>
+
 ## Обо мне
 
 Учусь на 2 курсе колледжа информационных и креативных технологий **IT-Hub** по специальности «Программист». Имею базовые знания нескольких языков программирования и уверенно разбираюсь в компьютерном железе: от подбора комплектующих до настройки BIOS и оптимизации ОС.
