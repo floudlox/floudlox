@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🐉 [floudlox] / [Coder]
+# 🐉 floudlox / coder
 
 # Привет, я Андрей👋
 
