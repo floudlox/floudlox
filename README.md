@@ -19,7 +19,7 @@
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=css" height="40" alt="csharp logo"  />
   <img width="12" />
-  <img src="https://img.shields.io/badge/VBA-867DB1?style=for-the-badge&logoColor=white"  />
+  <img src="https://img.shields.io/badge/VBA-867DB1?style=for-the-badge&logo=visualstudio&logoColor=white"  />
   <img width="12" />
 </div>
 
