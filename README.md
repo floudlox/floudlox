@@ -1,4 +1,4 @@
-## Hi there 👋
+## Приветствую!👋 Меня зовут Андрей, я учусь на 2 курсе колледжа информационных и креативных технологий IT-Hub на программиста!
 
 <!--
 **floudlox/floudlox** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
