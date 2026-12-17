@@ -6,7 +6,8 @@
 
 **C# · Python · HTML · CSS · VBA · Windows · BIOS · Железо**
 
-[Telegram](https://t.me/FLOUDLOX) · [GitHub](https://github.com/floudlox)
+[![GitHub](https://img.shields.io/badge/GitHub-floudlox-181717?style=flat-square&logo=github)](https://github.com/floudlox)
+[![Telegram](https://img.shields.io/badge/Telegram-@FLOUDLOX-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/FLOUDLOX)
 
 ###
 
