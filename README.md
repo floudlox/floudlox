@@ -21,6 +21,8 @@
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=windows" height="40" alt="csharp logo"  />
   <img width="12" />
+  <img src="https://skillicons.dev/icons?i=bios" height="40" alt="csharp logo"  />
+  <img width="12" />
 </div>
 
 ###
